@@ -19,7 +19,6 @@ Given an assembly, a set of metagenome-assembled genomes (MAGs / bins), a list o
 - [Quick start](#quick-start)
 - [Parameters](#parameters)
 - [Output](#output)
-- [Version history](#version-history)
 - [Citation](#citation)
 - [License](#license)
 
@@ -166,17 +165,6 @@ print(pair_results.query("status == 'CONFIRMED'")
 | `p_value`, `q_value` | Raw and BH-adjusted p-values from the one-sided LRT. |
 | `total_contacts` | Total Hi-C contacts between the plasmid and the MAG. |
 | `low_confidence` | `True` when `total_contacts < 10`; treat these estimates with caution. |
-
----
-
-## Version history
-
-| Version | File | Main changes |
-|---|---|---|
-| **v2.3** (current) | `copyN_pytorch_v2_3.py` | Hard shotgun-depth constraint via closed-form reparametrisation; early stopping; cluster bootstrap by MAG; `total_contacts` and `low_confidence` columns; bootstrap CIs for all pairs. |
-| v2.1 | `copyN_pytorch_v2_1.py` | Intermediate PyTorch release. |
-| v2.0 | `plastracker_pytorch.py` | Single-stage PyTorch model with intra-/inter-MAG noise terms, vectorised LRT and row-level bootstrap. |
-| v1 | `copyN.py` | Original two-step approach: fit the background model on within-MAG pairs, then solve for copy number from summed plasmid–MAG contacts. |
 
 ---
 
