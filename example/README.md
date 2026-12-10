@@ -31,3 +31,13 @@ To make your own example from full alignments:
 python make_example_bams.py hic  full_hic.querysorted.bam  hic_vs_contigs.querysorted.bam  0.20
 python make_example_bams.py sg   full_shotgun.sorted.bam   shotgun_vs_contigs.sorted.bam   0.06
 ```
+
+## Running it
+
+From the repo root:
+
+```bash
+python example/run_example.py
+```
+
+The simulated Hi-C library used two restriction enzymes, so the script passes `enzymes=["Sau3AI", "MluCI"]`. Results go to `example/output/`.

@@ -16,6 +16,7 @@ Given an assembly, a set of metagenome-assembled genomes (MAGs / bins), a list o
 
 - [Installation](#installation)
 - [Input files](#input-files)
+- [Example run](#example-run)
 - [Quick start](#quick-start)
 - [Parameters](#parameters)
 - [Output](#output)
@@ -67,6 +68,18 @@ bwa mem -5SP assembly.fa hic_R1.fq.gz hic_R2.fq.gz \
 bwa mem assembly.fa wgs_R1.fq.gz wgs_R2.fq.gz \
   | samtools sort -o wgs.sorted.bam -
 ```
+
+---
+
+## Example run
+
+The [`example/`](example) folder holds a small simulated community (10 MAGs, 13 plasmid contigs) so you can check that everything installs and runs. From the repo root:
+
+```bash
+python example/run_example.py
+```
+
+It takes about a minute on a laptop and writes `plasmid_host_copy_number.tsv` and `model_coefficients.tsv` to `example/output/`. The example BAMs are subsampled to fit on GitHub, so treat the results as a test of the software, not as reference values. See [`example/README.md`](example/README.md) for how the files were made.
 
 ---
 
