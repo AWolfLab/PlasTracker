@@ -25,13 +25,6 @@ The full alignments (6.7 GB Hi-C, 2.4 GB shotgun) are too large for GitHub. `mak
 
 Mapping positions, flags, MAPQ, CIGAR and template length are unchanged.
 
-To make your own example from full alignments:
-
-```
-python make_example_bams.py hic  full_hic.querysorted.bam  hic_vs_contigs.querysorted.bam  0.20
-python make_example_bams.py sg   full_shotgun.sorted.bam   shotgun_vs_contigs.sorted.bam   0.06
-```
-
 ## Running it
 
 From the repo root:
