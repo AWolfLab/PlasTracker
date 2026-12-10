@@ -1,0 +1,10 @@
+Bacteroides_cellulosilyticus
+Bacteroides_thetaiotaomicron
+Bifidobacterium_pseudocatenulatum
+Desulfovibrio_piger
+Eggerthella_lenta
+Enterocloster_bolteae
+Eubacterium_callanderi
+Phocaeicola_merdae
+Roseburia_intestinalis
+Ruthenibacterium_gauvreauii
