@@ -15,7 +15,7 @@ This example is for testing the software only. It is subsampled, so its copy-num
 | `shotgun_vs_contigs.sorted.bam` | Shotgun reads aligned to `contigs.fa`, sorted by coordinate |
 | `make_example_bams.py` | Script that made the two BAMs from the full alignments |
 
-## How the BAMs were reduced
+## Subsampling to generate example files
 
 The full alignments (6.7 GB Hi-C, 2.4 GB shotgun) are too large for GitHub. `make_example_bams.py` shrank them as follows:
 
